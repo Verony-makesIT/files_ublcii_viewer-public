@@ -1,0 +1,31 @@
+name: Bug report
+description: Report an issue with UBL, CII, or Factur-X/ZUGFeRD viewing
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remember: `files_ublcii_viewer` extracts and displays XML data; it does not validate invoices.
+  - type: input
+    attributes:
+      label: Nextcloud & App version
+      placeholder: "e.g. Nextcloud 30, files_ublcii_viewer v0.x"
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Format / Source
+      options:
+        - UBL XML
+        - CII XML
+        - Factur-X / ZUGFeRD (PDF)
+        - Peppol BIS / XRechnung
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: What did you open and what happened?
+    validations:
+      required: true
